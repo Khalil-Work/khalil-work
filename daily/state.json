@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "High thoughts must have high language.",
-    "author": "Aristophanes",
-    "date": "2026-11-28",
+    "text": "My definition of success is control.",
+    "author": "Kenneth Branagh",
+    "date": "2026-11-29",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Which of these is NOT considered to be a colour that makes up the rainbow?",
-    "answer": "Pink",
+    "question": "When was WhatsApp founded?",
+    "answer": "2009",
     "options": [
-      "Pink",
-      "Orange",
-      "Blue",
-      "Violet"
+      "2010",
+      "2009",
+      "2007",
+      "2012"
     ],
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-11-28T08:02:58.533126+00:00"
+    "updated": "2026-11-29T07:41:29.386515+00:00"
   },
-  "generated_at": "2026-11-28T08:02:58.533126+00:00",
+  "generated_at": "2026-11-29T07:41:29.386515+00:00",
   "warnings": []
 }

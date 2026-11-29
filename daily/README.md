@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-11-28
+## Daily inspiration · 2026-11-29
 
-> High thoughts must have high language.
+> My definition of success is control.
 
-— **Aristophanes**
+— **Kenneth Branagh**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-11-28
+## General-knowledge trivia · 2026-11-29
 
-Which of these is NOT considered to be a colour that makes up the rainbow?
+When was WhatsApp founded?
 
-- **A.** Pink
-- **B.** Orange
-- **C.** Blue
-- **D.** Violet
+- **A.** 2010
+- **B.** 2009
+- **C.** 2007
+- **D.** 2012
 
 <details><summary>Reveal the answer</summary>
 
-**Pink**
+**2009**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-11-28T08:02:58.533126+00:00.
+Timing sample last refreshed: 2026-11-29T07:41:29.386515+00:00.
 
-Last refresh attempt: 2026-11-28T08:02:58.533126+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-11-29T07:41:29.386515+00:00. If a provider is unavailable, its previous content and original date remain visible.
