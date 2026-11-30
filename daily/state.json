@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "My definition of success is control.",
-    "author": "Kenneth Branagh",
-    "date": "2026-11-29",
+    "text": "One never does wrong by doing right.",
+    "author": "Norman Vincent Peale",
+    "date": "2026-11-30",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "When was WhatsApp founded?",
-    "answer": "2009",
+    "question": "The drug cartel run by Pablo Escobar originated in which South American city?",
+    "answer": "Medellín",
     "options": [
-      "2010",
-      "2009",
-      "2007",
-      "2012"
+      "Medellín",
+      "Cali",
+      "Bogotá",
+      "Quito"
     ],
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-11-29T07:41:29.386515+00:00"
+    "updated": "2026-11-30T08:42:06.469283+00:00"
   },
-  "generated_at": "2026-11-29T07:41:29.386515+00:00",
+  "generated_at": "2026-11-30T08:42:06.469283+00:00",
   "warnings": []
 }
