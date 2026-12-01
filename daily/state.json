@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "One never does wrong by doing right.",
-    "author": "Norman Vincent Peale",
-    "date": "2026-11-30",
+    "text": "He who knows how to wait need make no concessions.",
+    "author": "Sigmund Freud",
+    "date": "2026-12-02",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "The drug cartel run by Pablo Escobar originated in which South American city?",
-    "answer": "Medellín",
+    "question": "Who is the author of Jurassic Park?",
+    "answer": "Michael Crichton",
     "options": [
-      "Medellín",
-      "Cali",
-      "Bogotá",
-      "Quito"
+      "Chuck Paluhniuk",
+      "Peter Benchley",
+      "Michael Crichton",
+      "Irvine Welsh"
     ],
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-11-30T08:42:06.469283+00:00"
+    "updated": "2026-12-01T16:16:13.696632+00:00"
   },
-  "generated_at": "2026-11-30T08:42:06.469283+00:00",
+  "generated_at": "2026-12-01T16:16:13.696632+00:00",
   "warnings": []
 }

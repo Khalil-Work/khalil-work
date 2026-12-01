@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-11-30
+## Daily inspiration · 2026-12-02
 
-> One never does wrong by doing right.
+> He who knows how to wait need make no concessions.
 
-— **Norman Vincent Peale**
+— **Sigmund Freud**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-11-30
+## General-knowledge trivia · 2026-12-02
 
-The drug cartel run by Pablo Escobar originated in which South American city?
+Who is the author of Jurassic Park?
 
-- **A.** Medellín
-- **B.** Cali
-- **C.** Bogotá
-- **D.** Quito
+- **A.** Chuck Paluhniuk
+- **B.** Peter Benchley
+- **C.** Michael Crichton
+- **D.** Irvine Welsh
 
 <details><summary>Reveal the answer</summary>
 
-**Medellín**
+**Michael Crichton**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-11-30T08:42:06.469283+00:00.
+Timing sample last refreshed: 2026-12-01T16:16:13.696632+00:00.
 
-Last refresh attempt: 2026-11-30T08:42:06.469283+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-01T16:16:13.696632+00:00. If a provider is unavailable, its previous content and original date remain visible.
