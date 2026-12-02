@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-02
+## Daily inspiration · 2026-12-03
 
-> He who knows how to wait need make no concessions.
+> Absurdity is the ecstasy of intellectualism.
 
-— **Sigmund Freud**
+— **Criss Jami**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-02
+## General-knowledge trivia · 2026-12-03
 
-Who is the author of Jurassic Park?
+What zodiac sign is represented by a pair of scales?
 
-- **A.** Chuck Paluhniuk
-- **B.** Peter Benchley
-- **C.** Michael Crichton
-- **D.** Irvine Welsh
+- **A.** Aries
+- **B.** Capricorn
+- **C.** Libra
+- **D.** Sagittarius
 
 <details><summary>Reveal the answer</summary>
 
-**Michael Crichton**
+**Libra**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-01T16:16:13.696632+00:00.
+Timing sample last refreshed: 2026-12-02T21:43:01.745180+00:00.
 
-Last refresh attempt: 2026-12-01T16:16:13.696632+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-02T21:43:01.745180+00:00. If a provider is unavailable, its previous content and original date remain visible.

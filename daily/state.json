@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "He who knows how to wait need make no concessions.",
-    "author": "Sigmund Freud",
-    "date": "2026-12-02",
+    "text": "Absurdity is the ecstasy of intellectualism.",
+    "author": "Criss Jami",
+    "date": "2026-12-03",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Who is the author of Jurassic Park?",
-    "answer": "Michael Crichton",
+    "question": "What zodiac sign is represented by a pair of scales?",
+    "answer": "Libra",
     "options": [
-      "Chuck Paluhniuk",
-      "Peter Benchley",
-      "Michael Crichton",
-      "Irvine Welsh"
+      "Aries",
+      "Capricorn",
+      "Libra",
+      "Sagittarius"
     ],
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-01T16:16:13.696632+00:00"
+    "updated": "2026-12-02T21:43:01.745180+00:00"
   },
-  "generated_at": "2026-12-01T16:16:13.696632+00:00",
+  "generated_at": "2026-12-02T21:43:01.745180+00:00",
   "warnings": []
 }
