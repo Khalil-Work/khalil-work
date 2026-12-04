@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Absurdity is the ecstasy of intellectualism.",
-    "author": "Criss Jami",
-    "date": "2026-12-03",
+    "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
+    "author": "Miguel de Cervantes",
+    "date": "2026-12-04",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "What zodiac sign is represented by a pair of scales?",
-    "answer": "Libra",
+    "question": "What do sailors call the left side of a boat?",
+    "answer": "Port",
     "options": [
-      "Aries",
-      "Capricorn",
-      "Libra",
-      "Sagittarius"
+      "Starboard",
+      "Stern",
+      "Bow",
+      "Port"
     ],
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-02T21:43:01.745180+00:00"
+    "updated": "2026-12-04T01:13:38.761444+00:00"
   },
-  "generated_at": "2026-12-02T21:43:01.745180+00:00",
+  "generated_at": "2026-12-04T01:13:38.761444+00:00",
   "warnings": []
 }
