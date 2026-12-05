@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-04
+## Daily inspiration · 2026-12-05
 
-> He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.
+> From morning till night, we should never rely on a single thing.
 
-— **Miguel de Cervantes**
+— **Huang Po**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-04
+## General-knowledge trivia · 2026-12-05
 
-What do sailors call the left side of a boat?
+Which of these colours is NOT featured in the logo for Google?
 
-- **A.** Starboard
-- **B.** Stern
-- **C.** Bow
-- **D.** Port
+- **A.** Green
+- **B.** Blue
+- **C.** Yellow
+- **D.** Pink
 
 <details><summary>Reveal the answer</summary>
 
-**Port**
+**Pink**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-04T01:13:38.761444+00:00.
+Timing sample last refreshed: 2026-12-05T08:01:29.318776+00:00.
 
-Last refresh attempt: 2026-12-04T01:13:38.761444+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-05T08:01:29.318776+00:00. If a provider is unavailable, its previous content and original date remain visible.
