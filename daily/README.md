@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-05
+## Daily inspiration · 2026-12-06
 
-> From morning till night, we should never rely on a single thing.
+> A leader leads by example, not by force.
 
-— **Huang Po**
+— **Sun Tzu**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-05
+## General-knowledge trivia · 2026-12-06
 
-Which of these colours is NOT featured in the logo for Google?
+Named after the mallow flower, mauve is a shade of what?
 
-- **A.** Green
-- **B.** Blue
-- **C.** Yellow
+- **A.** Brown
+- **B.** Red
+- **C.** Purple
 - **D.** Pink
 
 <details><summary>Reveal the answer</summary>
 
-**Pink**
+**Purple**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-05T08:01:29.318776+00:00.
+Timing sample last refreshed: 2026-12-06T07:48:28.140759+00:00.
 
-Last refresh attempt: 2026-12-05T08:01:29.318776+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-06T07:48:28.140759+00:00. If a provider is unavailable, its previous content and original date remain visible.
