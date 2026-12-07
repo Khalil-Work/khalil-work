@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-06
+## Daily inspiration · 2026-12-07
 
-> A leader leads by example, not by force.
+> The salvation of the world lies in the human heart.
 
-— **Sun Tzu**
+— **Vaclav Havel**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-06
+## General-knowledge trivia · 2026-12-07
 
-Named after the mallow flower, mauve is a shade of what?
+In which year did Ghana gain independence?
 
-- **A.** Brown
-- **B.** Red
-- **C.** Purple
-- **D.** Pink
+- **A.** 1947
+- **B.** 1960
+- **C.** 1958
+- **D.** 1957
 
 <details><summary>Reveal the answer</summary>
 
-**Purple**
+**1957**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-06T07:48:28.140759+00:00.
+Timing sample last refreshed: 2026-12-07T08:33:25.894321+00:00.
 
-Last refresh attempt: 2026-12-06T07:48:28.140759+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-07T08:33:25.894321+00:00. If a provider is unavailable, its previous content and original date remain visible.
