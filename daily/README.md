@@ -1,14 +1,14 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-07
+## Daily inspiration · 2026-12-08
 
-> The salvation of the world lies in the human heart.
+> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
 
-— **Vaclav Havel**
+— **Earl Nightingale**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-07
+## General-knowledge trivia · 2026-12-08
 
 In which year did Ghana gain independence?
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-07T08:33:25.894321+00:00.
+Timing sample last refreshed: 2026-12-08T11:00:20.337696+00:00.
 
-Last refresh attempt: 2026-12-07T08:33:25.894321+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-08T11:00:20.337696+00:00. If a provider is unavailable, its previous content and original date remain visible.
