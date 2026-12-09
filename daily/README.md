@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-08
+## Daily inspiration · 2026-12-09
 
-> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
+> Stop wasting time defending your problems and work on addressing them instead.
 
-— **Earl Nightingale**
+— **Celestine Chua**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-08
+## General-knowledge trivia · 2026-12-09
 
-In which year did Ghana gain independence?
+Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?
 
-- **A.** 1947
-- **B.** 1960
-- **C.** 1958
-- **D.** 1957
+- **A.** 12,092 feet
+- **B.** 79 feet
+- **C.** 1,640 feet
+- **D.** 282 feet
 
 <details><summary>Reveal the answer</summary>
 
-**1957**
+**282 feet**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-08T11:00:20.337696+00:00.
+Timing sample last refreshed: 2026-12-09T11:40:51.155069+00:00.
 
-Last refresh attempt: 2026-12-08T11:00:20.337696+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-09T11:40:51.155069+00:00. If a provider is unavailable, its previous content and original date remain visible.

@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.",
-    "author": "Earl Nightingale",
-    "date": "2026-12-08",
+    "text": "Stop wasting time defending your problems and work on addressing them instead.",
+    "author": "Celestine Chua",
+    "date": "2026-12-09",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "In which year did Ghana gain independence?",
-    "answer": "1957",
+    "question": "Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?",
+    "answer": "282 feet",
     "options": [
-      "1947",
-      "1960",
-      "1958",
-      "1957"
+      "12,092 feet",
+      "79 feet",
+      "1,640 feet",
+      "282 feet"
     ],
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-08T11:00:20.337696+00:00"
+    "updated": "2026-12-09T11:40:51.155069+00:00"
   },
-  "generated_at": "2026-12-08T11:00:20.337696+00:00",
+  "generated_at": "2026-12-09T11:40:51.155069+00:00",
   "warnings": []
 }
