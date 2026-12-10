@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-09
+## Daily inspiration · 2026-12-10
 
-> Stop wasting time defending your problems and work on addressing them instead.
+> It's much better to do good in a way that no one knows anything about it.
 
-— **Celestine Chua**
+— **Leo Tolstoy**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-09
+## General-knowledge trivia · 2026-12-10
 
-Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?
+What was Mountain Dew's original slogan?
 
-- **A.** 12,092 feet
-- **B.** 79 feet
-- **C.** 1,640 feet
-- **D.** 282 feet
+- **A.** Yahoo! Mountain Dew... It'll tickle your innards!
+- **B.** Do The Dew
+- **C.** Get' that barefoot feelin' drinkin' Mountain Dew
+- **D.** Give Me A Dew
 
 <details><summary>Reveal the answer</summary>
 
-**282 feet**
+**Yahoo! Mountain Dew... It'll tickle your innards!**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-09T11:40:51.155069+00:00.
+Timing sample last refreshed: 2026-12-10T14:35:29.634078+00:00.
 
-Last refresh attempt: 2026-12-09T11:40:51.155069+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-10T14:35:29.634078+00:00. If a provider is unavailable, its previous content and original date remain visible.
