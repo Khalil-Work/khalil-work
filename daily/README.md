@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-10
+## Daily inspiration · 2026-12-11
 
-> It's much better to do good in a way that no one knows anything about it.
+> Nothing is really work unless you would rather be doing something else.
 
-— **Leo Tolstoy**
+— **James Matthew Barrie**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-10
+## General-knowledge trivia · 2026-12-11
 
-What was Mountain Dew's original slogan?
+Which of the following is NOT one of Aesop's fables?
 
-- **A.** Yahoo! Mountain Dew... It'll tickle your innards!
-- **B.** Do The Dew
-- **C.** Get' that barefoot feelin' drinkin' Mountain Dew
-- **D.** Give Me A Dew
+- **A.** The Frog and the Ox
+- **B.** The Fox and the Hound
+- **C.** The Tortoise and the Hare
+- **D.** The Fox and the Grapes
 
 <details><summary>Reveal the answer</summary>
 
-**Yahoo! Mountain Dew... It'll tickle your innards!**
+**The Fox and the Hound**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-10T14:35:29.634078+00:00.
+Timing sample last refreshed: 2026-12-11T15:23:23.535176+00:00.
 
-Last refresh attempt: 2026-12-10T14:35:29.634078+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-11T15:23:23.535176+00:00. If a provider is unavailable, its previous content and original date remain visible.
