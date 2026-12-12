@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-11
+## Daily inspiration · 2026-12-12
 
-> Nothing is really work unless you would rather be doing something else.
+> If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.
 
-— **James Matthew Barrie**
+— **Andrew Carnegie**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-11
+## General-knowledge trivia · 2026-12-12
 
-Which of the following is NOT one of Aesop's fables?
+What does the "G" mean in "G-Man"?
 
-- **A.** The Frog and the Ox
-- **B.** The Fox and the Hound
-- **C.** The Tortoise and the Hare
-- **D.** The Fox and the Grapes
+- **A.** Geronimo
+- **B.** Government
+- **C.** Going
+- **D.** Ghost
 
 <details><summary>Reveal the answer</summary>
 
-**The Fox and the Hound**
+**Government**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-11T15:23:23.535176+00:00.
+Timing sample last refreshed: 2026-12-12T14:55:02.579200+00:00.
 
-Last refresh attempt: 2026-12-11T15:23:23.535176+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-12T14:55:02.579200+00:00. If a provider is unavailable, its previous content and original date remain visible.
