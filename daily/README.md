@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-12
+## Daily inspiration · 2026-12-13
 
-> If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.
+> To become what you are not, behave as you do not.
 
-— **Andrew Carnegie**
+— **T.S. Eliot**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-12
+## General-knowledge trivia · 2026-12-13
 
-What does the "G" mean in "G-Man"?
+In which country was the Michelin tire company founded in 1889?
 
-- **A.** Geronimo
-- **B.** Government
-- **C.** Going
-- **D.** Ghost
+- **A.** Italy
+- **B.** Germany
+- **C.** United Kingdom
+- **D.** France
 
 <details><summary>Reveal the answer</summary>
 
-**Government**
+**France**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-12T14:55:02.579200+00:00.
+Timing sample last refreshed: 2026-12-13T13:36:12.984082+00:00.
 
-Last refresh attempt: 2026-12-12T14:55:02.579200+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-13T13:36:12.984082+00:00. If a provider is unavailable, its previous content and original date remain visible.

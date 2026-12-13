@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.",
-    "author": "Andrew Carnegie",
-    "date": "2026-12-12",
+    "text": "To become what you are not, behave as you do not.",
+    "author": "T.S. Eliot",
+    "date": "2026-12-13",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "What does the \"G\" mean in \"G-Man\"?",
-    "answer": "Government",
+    "question": "In which country was the Michelin tire company founded in 1889?",
+    "answer": "France",
     "options": [
-      "Geronimo",
-      "Government",
-      "Going",
-      "Ghost"
+      "Italy",
+      "Germany",
+      "United Kingdom",
+      "France"
     ],
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-12T14:55:02.579200+00:00"
+    "updated": "2026-12-13T13:36:12.984082+00:00"
   },
-  "generated_at": "2026-12-12T14:55:02.579200+00:00",
+  "generated_at": "2026-12-13T13:36:12.984082+00:00",
   "warnings": []
 }
