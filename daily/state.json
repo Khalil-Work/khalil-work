@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "To become what you are not, behave as you do not.",
-    "author": "T.S. Eliot",
-    "date": "2026-12-13",
+    "text": "A goal is a dream with a deadline.",
+    "author": "Napoleon Hill",
+    "date": "2026-12-14",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "In which country was the Michelin tire company founded in 1889?",
-    "answer": "France",
+    "question": "Foie gras is a French delicacy typically made from what part of a duck or goose?",
+    "answer": "Liver",
     "options": [
-      "Italy",
-      "Germany",
-      "United Kingdom",
-      "France"
+      "Heart",
+      "Stomach",
+      "Liver",
+      "Intestines"
     ],
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-13T13:36:12.984082+00:00"
+    "updated": "2026-12-14T14:30:12.477585+00:00"
   },
-  "generated_at": "2026-12-13T13:36:12.984082+00:00",
+  "generated_at": "2026-12-14T14:30:12.477585+00:00",
   "warnings": []
 }

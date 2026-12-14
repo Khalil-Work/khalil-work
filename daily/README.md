@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-13
+## Daily inspiration · 2026-12-14
 
-> To become what you are not, behave as you do not.
+> A goal is a dream with a deadline.
 
-— **T.S. Eliot**
+— **Napoleon Hill**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-13
+## General-knowledge trivia · 2026-12-14
 
-In which country was the Michelin tire company founded in 1889?
+Foie gras is a French delicacy typically made from what part of a duck or goose?
 
-- **A.** Italy
-- **B.** Germany
-- **C.** United Kingdom
-- **D.** France
+- **A.** Heart
+- **B.** Stomach
+- **C.** Liver
+- **D.** Intestines
 
 <details><summary>Reveal the answer</summary>
 
-**France**
+**Liver**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-13T13:36:12.984082+00:00.
+Timing sample last refreshed: 2026-12-14T14:30:12.477585+00:00.
 
-Last refresh attempt: 2026-12-13T13:36:12.984082+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-14T14:30:12.477585+00:00. If a provider is unavailable, its previous content and original date remain visible.
