@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-15T19:39:22.950727+00:00.
+Timing sample last refreshed: 2026-12-16T11:47:55.453047+00:00.
 
-Last refresh attempt: 2026-12-15T19:39:22.950727+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-16T11:47:55.453047+00:00. If a provider is unavailable, its previous content and original date remain visible.
