@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-16
+## Daily inspiration · 2026-12-17
 
-> You are not only responsible for what you say, but also for what you do not say.
+> Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.
 
-— **Martin Luther**
+— **Robert Kiyosaki**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-16
+## General-knowledge trivia · 2026-12-17
 
-What is the official language in Barcelona beside Spanish?
+In linguistics, which of the following is not one of the Gricean Maxims under the Cooperative Principal?
 
-- **A.** Galician
-- **B.** Basque
-- **C.** French
-- **D.** Catalan
+- **A.** Length
+- **B.** Quality
+- **C.** Relation
+- **D.** Manner
 
 <details><summary>Reveal the answer</summary>
 
-**Catalan**
+**Length**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-16T11:47:55.453047+00:00.
+Timing sample last refreshed: 2026-12-17T06:06:25.915792+00:00.
 
-Last refresh attempt: 2026-12-16T11:47:55.453047+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-17T06:06:25.915792+00:00. If a provider is unavailable, its previous content and original date remain visible.
