@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-17
+## Daily inspiration · 2026-12-18
 
-> Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.
+> Start the day with love, spend the day with love, fill the day with love and end the day with love.
 
-— **Robert Kiyosaki**
+— **Sathya Sai Baba**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-17
+## General-knowledge trivia · 2026-12-18
 
-In linguistics, which of the following is not one of the Gricean Maxims under the Cooperative Principal?
+Which one of these Swedish companies was founded in 1943?
 
-- **A.** Length
-- **B.** Quality
-- **C.** Relation
-- **D.** Manner
+- **A.** H & M
+- **B.** IKEA
+- **C.** Lindex
+- **D.** Clas Ohlson
 
 <details><summary>Reveal the answer</summary>
 
-**Length**
+**IKEA**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-17T06:06:25.915792+00:00.
+Timing sample last refreshed: 2026-12-18T05:36:42.882764+00:00.
 
-Last refresh attempt: 2026-12-17T06:06:25.915792+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-18T05:36:42.882764+00:00. If a provider is unavailable, its previous content and original date remain visible.
