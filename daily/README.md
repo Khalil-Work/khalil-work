@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-18
+## Daily inspiration · 2026-12-19
 
-> Start the day with love, spend the day with love, fill the day with love and end the day with love.
+> Others have seen what is and asked why. I have seen what could be and asked why not
 
-— **Sathya Sai Baba**
+— **Pablo Picasso**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-18
+## General-knowledge trivia · 2026-12-19
 
-Which one of these Swedish companies was founded in 1943?
+Which one of the following rhythm games was made by Harmonix?
 
-- **A.** H & M
-- **B.** IKEA
-- **C.** Lindex
-- **D.** Clas Ohlson
+- **A.** Guitar Hero Live
+- **B.** Rock Band
+- **C.** Meat Beat Mania
+- **D.** Dance Dance Revolution
 
 <details><summary>Reveal the answer</summary>
 
-**IKEA**
+**Rock Band**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-18T05:36:42.882764+00:00.
+Timing sample last refreshed: 2026-12-19T05:27:19.804231+00:00.
 
-Last refresh attempt: 2026-12-18T05:36:42.882764+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-19T05:27:19.804231+00:00. If a provider is unavailable, its previous content and original date remain visible.

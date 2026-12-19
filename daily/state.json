@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Start the day with love, spend the day with love, fill the day with love and end the day with love.",
-    "author": "Sathya Sai Baba",
-    "date": "2026-12-18",
+    "text": "Others have seen what is and asked why. I have seen what could be and asked why not",
+    "author": "Pablo Picasso",
+    "date": "2026-12-19",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Which one of these Swedish companies was founded in 1943?",
-    "answer": "IKEA",
+    "question": "Which one of the following rhythm games was made by Harmonix?",
+    "answer": "Rock Band",
     "options": [
-      "H & M",
-      "IKEA",
-      "Lindex",
-      "Clas Ohlson"
+      "Guitar Hero Live",
+      "Rock Band",
+      "Meat Beat Mania",
+      "Dance Dance Revolution"
     ],
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-18T05:36:42.882764+00:00"
+    "updated": "2026-12-19T05:27:19.804231+00:00"
   },
-  "generated_at": "2026-12-18T05:36:42.882764+00:00",
+  "generated_at": "2026-12-19T05:27:19.804231+00:00",
   "warnings": []
 }
