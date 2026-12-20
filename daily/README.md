@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-19
+## Daily inspiration · 2026-12-20
 
-> Others have seen what is and asked why. I have seen what could be and asked why not
+> Health is the greatest of all possessions.
 
-— **Pablo Picasso**
+— **Jonathan Swift**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-19
+## General-knowledge trivia · 2026-12-20
 
-Which one of the following rhythm games was made by Harmonix?
+Which of the following is the IATA code for Manchester Airport?
 
-- **A.** Guitar Hero Live
-- **B.** Rock Band
-- **C.** Meat Beat Mania
-- **D.** Dance Dance Revolution
+- **A.** LHR
+- **B.** EGCC
+- **C.** MAN
+- **D.** EGLL
 
 <details><summary>Reveal the answer</summary>
 
-**Rock Band**
+**MAN**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-19T05:27:19.804231+00:00.
+Timing sample last refreshed: 2026-12-20T05:17:42.609621+00:00.
 
-Last refresh attempt: 2026-12-19T05:27:19.804231+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-20T05:17:42.609621+00:00. If a provider is unavailable, its previous content and original date remain visible.

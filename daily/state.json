@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Others have seen what is and asked why. I have seen what could be and asked why not",
-    "author": "Pablo Picasso",
-    "date": "2026-12-19",
+    "text": "Health is the greatest of all possessions.",
+    "author": "Jonathan Swift",
+    "date": "2026-12-20",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Which one of the following rhythm games was made by Harmonix?",
-    "answer": "Rock Band",
+    "question": "Which of the following is the IATA code for Manchester Airport?",
+    "answer": "MAN",
     "options": [
-      "Guitar Hero Live",
-      "Rock Band",
-      "Meat Beat Mania",
-      "Dance Dance Revolution"
+      "LHR",
+      "EGCC",
+      "MAN",
+      "EGLL"
     ],
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-19T05:27:19.804231+00:00"
+    "updated": "2026-12-20T05:17:42.609621+00:00"
   },
-  "generated_at": "2026-12-19T05:27:19.804231+00:00",
+  "generated_at": "2026-12-20T05:17:42.609621+00:00",
   "warnings": []
 }
