@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-20
+## Daily inspiration · 2026-12-21
 
-> Health is the greatest of all possessions.
+> Successful people do what unsuccessful people are not willing to do.
 
-— **Jonathan Swift**
+— **Jim Rohn**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-20
+## General-knowledge trivia · 2026-12-21
 
-Which of the following is the IATA code for Manchester Airport?
+What is the Spanish word for "donkey"?
 
-- **A.** LHR
-- **B.** EGCC
-- **C.** MAN
-- **D.** EGLL
+- **A.** Perro
+- **B.** Caballo
+- **C.** Burro
+- **D.** Toro
 
 <details><summary>Reveal the answer</summary>
 
-**MAN**
+**Burro**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-20T05:17:42.609621+00:00.
+Timing sample last refreshed: 2026-12-21T05:54:09.095995+00:00.
 
-Last refresh attempt: 2026-12-20T05:17:42.609621+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-21T05:54:09.095995+00:00. If a provider is unavailable, its previous content and original date remain visible.
