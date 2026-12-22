@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-21
+## Daily inspiration · 2026-12-22
 
-> Successful people do what unsuccessful people are not willing to do.
+> Facts are the enemy of truth.
 
-— **Jim Rohn**
+— **Miguel de Cervantes**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-21
+## General-knowledge trivia · 2026-12-22
 
-What is the Spanish word for "donkey"?
+What is the last letter of the Greek alphabet?
 
-- **A.** Perro
-- **B.** Caballo
-- **C.** Burro
-- **D.** Toro
+- **A.** Epsilon
+- **B.** Mu
+- **C.** Omega
+- **D.** Kappa
 
 <details><summary>Reveal the answer</summary>
 
-**Burro**
+**Omega**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-21T05:54:09.095995+00:00.
+Timing sample last refreshed: 2026-12-22T06:51:06.523255+00:00.
 
-Last refresh attempt: 2026-12-21T05:54:09.095995+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-22T06:51:06.523255+00:00. If a provider is unavailable, its previous content and original date remain visible.

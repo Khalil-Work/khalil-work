@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Successful people do what unsuccessful people are not willing to do.",
-    "author": "Jim Rohn",
-    "date": "2026-12-21",
+    "text": "Facts are the enemy of truth.",
+    "author": "Miguel de Cervantes",
+    "date": "2026-12-22",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "What is the Spanish word for \"donkey\"?",
-    "answer": "Burro",
+    "question": "What is the last letter of the Greek alphabet?",
+    "answer": "Omega",
     "options": [
-      "Perro",
-      "Caballo",
-      "Burro",
-      "Toro"
+      "Epsilon",
+      "Mu",
+      "Omega",
+      "Kappa"
     ],
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-21T05:54:09.095995+00:00"
+    "updated": "2026-12-22T06:51:06.523255+00:00"
   },
-  "generated_at": "2026-12-21T05:54:09.095995+00:00",
+  "generated_at": "2026-12-22T06:51:06.523255+00:00",
   "warnings": []
 }
