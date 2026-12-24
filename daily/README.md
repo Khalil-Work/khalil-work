@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-23
+## Daily inspiration · 2026-12-24
 
-> You are not only responsible for what you say, but also for what you do not say.
+> Hope is a waking dream.
 
-— **Martin Luther**
+— **Aristotle**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-23
+## General-knowledge trivia · 2026-12-24
 
-Five dollars is worth how many nickels?
+What is the average life span of a garden ant?
 
-- **A.** 50
-- **B.** 25
-- **C.** 69
-- **D.** 100
+- **A.** 1 week
+- **B.** 24 hours
+- **C.** 15 years
+- **D.** 3 years
 
 <details><summary>Reveal the answer</summary>
 
-**100**
+**15 years**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-23T06:15:28.270716+00:00.
+Timing sample last refreshed: 2026-12-24T06:22:38.851951+00:00.
 
-Last refresh attempt: 2026-12-23T06:15:28.270716+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-24T06:22:38.851951+00:00. If a provider is unavailable, its previous content and original date remain visible.
