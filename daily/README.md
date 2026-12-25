@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-24
+## Daily inspiration · 2026-12-25
 
-> Hope is a waking dream.
+> Change is hardest at the beginning, messiest in the middle and best at the end.
 
-— **Aristotle**
+— **Robin Sharma**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-24
+## General-knowledge trivia · 2026-12-25
 
-What is the average life span of a garden ant?
+Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?
 
-- **A.** 1 week
-- **B.** 24 hours
-- **C.** 15 years
-- **D.** 3 years
+- **A.** Fruit Brute
+- **B.** Count Chocula
+- **C.** Franken Berry
+- **D.** Boo-Berry
 
 <details><summary>Reveal the answer</summary>
 
-**15 years**
+**Fruit Brute**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-24T06:22:38.851951+00:00.
+Timing sample last refreshed: 2026-12-25T06:26:19.899492+00:00.
 
-Last refresh attempt: 2026-12-24T06:22:38.851951+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-25T06:26:19.899492+00:00. If a provider is unavailable, its previous content and original date remain visible.

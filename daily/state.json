@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Hope is a waking dream.",
-    "author": "Aristotle",
-    "date": "2026-12-24",
+    "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
+    "author": "Robin Sharma",
+    "date": "2026-12-25",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "What is the average life span of a garden ant?",
-    "answer": "15 years",
+    "question": "Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?",
+    "answer": "Fruit Brute",
     "options": [
-      "1 week",
-      "24 hours",
-      "15 years",
-      "3 years"
+      "Fruit Brute",
+      "Count Chocula",
+      "Franken Berry",
+      "Boo-Berry"
     ],
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-24T06:22:38.851951+00:00"
+    "updated": "2026-12-25T06:26:19.899492+00:00"
   },
-  "generated_at": "2026-12-24T06:22:38.851951+00:00",
+  "generated_at": "2026-12-25T06:26:19.899492+00:00",
   "warnings": []
 }
