@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
-    "author": "Robin Sharma",
-    "date": "2026-12-25",
+    "text": "Preoccupied with a single leaf you won't see the tree.",
+    "author": "Unknown",
+    "date": "2026-12-26",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?",
-    "answer": "Fruit Brute",
+    "question": "How would one say goodbye in Spanish?",
+    "answer": "Adiós",
     "options": [
-      "Fruit Brute",
-      "Count Chocula",
-      "Franken Berry",
-      "Boo-Berry"
+      "Adiós",
+      "Hola",
+      "Salir",
+      "Au Revoir"
     ],
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-25T06:26:19.899492+00:00"
+    "updated": "2026-12-26T06:12:35.366431+00:00"
   },
-  "generated_at": "2026-12-25T06:26:19.899492+00:00",
+  "generated_at": "2026-12-26T06:12:35.366431+00:00",
   "warnings": []
 }

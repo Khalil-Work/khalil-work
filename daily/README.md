@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-25
+## Daily inspiration · 2026-12-26
 
-> Change is hardest at the beginning, messiest in the middle and best at the end.
+> Preoccupied with a single leaf you won't see the tree.
 
-— **Robin Sharma**
+— **Unknown**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-25
+## General-knowledge trivia · 2026-12-26
 
-Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?
+How would one say goodbye in Spanish?
 
-- **A.** Fruit Brute
-- **B.** Count Chocula
-- **C.** Franken Berry
-- **D.** Boo-Berry
+- **A.** Adiós
+- **B.** Hola
+- **C.** Salir
+- **D.** Au Revoir
 
 <details><summary>Reveal the answer</summary>
 
-**Fruit Brute**
+**Adiós**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-25T06:26:19.899492+00:00.
+Timing sample last refreshed: 2026-12-26T06:12:35.366431+00:00.
 
-Last refresh attempt: 2026-12-25T06:26:19.899492+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-26T06:12:35.366431+00:00. If a provider is unavailable, its previous content and original date remain visible.
