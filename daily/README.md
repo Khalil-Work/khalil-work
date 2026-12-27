@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-26
+## Daily inspiration · 2026-12-27
 
-> Preoccupied with a single leaf you won't see the tree.
+> It's your life-but only if you make it so.
 
-— **Unknown**
+— **Eleanor Roosevelt**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-26
+## General-knowledge trivia · 2026-12-27
 
-How would one say goodbye in Spanish?
+Astraphobia is the irrational fear of what?
 
-- **A.** Adiós
-- **B.** Hola
-- **C.** Salir
-- **D.** Au Revoir
+- **A.** Wind
+- **B.** Snow
+- **C.** Thunder
+- **D.** Rain
 
 <details><summary>Reveal the answer</summary>
 
-**Adiós**
+**Thunder**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-26T06:12:35.366431+00:00.
+Timing sample last refreshed: 2026-12-27T05:59:17.429797+00:00.
 
-Last refresh attempt: 2026-12-26T06:12:35.366431+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-27T05:59:17.429797+00:00. If a provider is unavailable, its previous content and original date remain visible.

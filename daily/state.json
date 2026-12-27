@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Preoccupied with a single leaf you won't see the tree.",
-    "author": "Unknown",
-    "date": "2026-12-26",
+    "text": "It's your life-but only if you make it so.",
+    "author": "Eleanor Roosevelt",
+    "date": "2026-12-27",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "How would one say goodbye in Spanish?",
-    "answer": "Adiós",
+    "question": "Astraphobia is the irrational fear of what?",
+    "answer": "Thunder",
     "options": [
-      "Adiós",
-      "Hola",
-      "Salir",
-      "Au Revoir"
+      "Wind",
+      "Snow",
+      "Thunder",
+      "Rain"
     ],
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-26T06:12:35.366431+00:00"
+    "updated": "2026-12-27T05:59:17.429797+00:00"
   },
-  "generated_at": "2026-12-26T06:12:35.366431+00:00",
+  "generated_at": "2026-12-27T05:59:17.429797+00:00",
   "warnings": []
 }
