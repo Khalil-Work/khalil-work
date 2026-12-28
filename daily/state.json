@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "It's your life-but only if you make it so.",
-    "author": "Eleanor Roosevelt",
-    "date": "2026-12-27",
+    "text": "It is the power of thought that gives man power over nature.",
+    "author": "Hans Christian Andersen",
+    "date": "2026-12-28",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Astraphobia is the irrational fear of what?",
-    "answer": "Thunder",
+    "question": "Trypophobia is the fear of",
+    "answer": "groups of holes",
     "options": [
-      "Wind",
-      "Snow",
-      "Thunder",
-      "Rain"
+      "groups of holes",
+      "swimming in deep water",
+      "eating too much",
+      "public speaking"
     ],
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-27T05:59:17.429797+00:00"
+    "updated": "2026-12-28T06:55:55.887116+00:00"
   },
-  "generated_at": "2026-12-27T05:59:17.429797+00:00",
+  "generated_at": "2026-12-28T06:55:55.887116+00:00",
   "warnings": []
 }

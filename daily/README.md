@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-27
+## Daily inspiration · 2026-12-28
 
-> It's your life-but only if you make it so.
+> It is the power of thought that gives man power over nature.
 
-— **Eleanor Roosevelt**
+— **Hans Christian Andersen**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-27
+## General-knowledge trivia · 2026-12-28
 
-Astraphobia is the irrational fear of what?
+Trypophobia is the fear of
 
-- **A.** Wind
-- **B.** Snow
-- **C.** Thunder
-- **D.** Rain
+- **A.** groups of holes
+- **B.** swimming in deep water
+- **C.** eating too much
+- **D.** public speaking
 
 <details><summary>Reveal the answer</summary>
 
-**Thunder**
+**groups of holes**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-27T05:59:17.429797+00:00.
+Timing sample last refreshed: 2026-12-28T06:55:55.887116+00:00.
 
-Last refresh attempt: 2026-12-27T05:59:17.429797+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-28T06:55:55.887116+00:00. If a provider is unavailable, its previous content and original date remain visible.
