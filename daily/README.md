@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-28
+## Daily inspiration · 2026-12-29
 
-> It is the power of thought that gives man power over nature.
+> The difference between winning and losing is most often not quitting.
 
-— **Hans Christian Andersen**
+— **Walt Disney**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-28
+## General-knowledge trivia · 2026-12-29
 
-Trypophobia is the fear of
+In a standard set of playing cards, which is the only king without a moustache?
 
-- **A.** groups of holes
-- **B.** swimming in deep water
-- **C.** eating too much
-- **D.** public speaking
+- **A.** Hearts
+- **B.** Clubs
+- **C.** Spades
+- **D.** Diamonds
 
 <details><summary>Reveal the answer</summary>
 
-**groups of holes**
+**Hearts**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-28T06:55:55.887116+00:00.
+Timing sample last refreshed: 2026-12-29T07:23:44.701551+00:00.
 
-Last refresh attempt: 2026-12-28T06:55:55.887116+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-29T07:23:44.701551+00:00. If a provider is unavailable, its previous content and original date remain visible.
