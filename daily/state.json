@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "The difference between winning and losing is most often not quitting.",
-    "author": "Walt Disney",
-    "date": "2026-12-29",
+    "text": "Failure is feedback. Learn from it and move on.",
+    "author": "Jack Butcher",
+    "date": "2026-12-30",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "In a standard set of playing cards, which is the only king without a moustache?",
-    "answer": "Hearts",
+    "question": "Which is the capital of Spain?",
+    "answer": "Madrid",
     "options": [
-      "Hearts",
-      "Clubs",
-      "Spades",
-      "Diamonds"
+      "Barcelona",
+      "Lisboa",
+      "Madrid",
+      "Paris"
     ],
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-29T07:23:44.701551+00:00"
+    "updated": "2026-12-30T06:49:10.081165+00:00"
   },
-  "generated_at": "2026-12-29T07:23:44.701551+00:00",
+  "generated_at": "2026-12-30T06:49:10.081165+00:00",
   "warnings": []
 }

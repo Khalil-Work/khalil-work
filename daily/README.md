@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-29
+## Daily inspiration · 2026-12-30
 
-> The difference between winning and losing is most often not quitting.
+> Failure is feedback. Learn from it and move on.
 
-— **Walt Disney**
+— **Jack Butcher**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-29
+## General-knowledge trivia · 2026-12-30
 
-In a standard set of playing cards, which is the only king without a moustache?
+Which is the capital of Spain?
 
-- **A.** Hearts
-- **B.** Clubs
-- **C.** Spades
-- **D.** Diamonds
+- **A.** Barcelona
+- **B.** Lisboa
+- **C.** Madrid
+- **D.** Paris
 
 <details><summary>Reveal the answer</summary>
 
-**Hearts**
+**Madrid**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-29T07:23:44.701551+00:00.
+Timing sample last refreshed: 2026-12-30T06:49:10.081165+00:00.
 
-Last refresh attempt: 2026-12-29T07:23:44.701551+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-30T06:49:10.081165+00:00. If a provider is unavailable, its previous content and original date remain visible.
