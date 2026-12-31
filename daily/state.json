@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Failure is feedback. Learn from it and move on.",
-    "author": "Jack Butcher",
-    "date": "2026-12-30",
+    "text": "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.",
+    "author": "Unknown",
+    "date": "2026-12-31",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "Which is the capital of Spain?",
-    "answer": "Madrid",
+    "question": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?",
+    "answer": "Empire State Building, United States",
     "options": [
-      "Barcelona",
-      "Lisboa",
-      "Madrid",
-      "Paris"
+      "Gevora Hotal, United Arab Emirates",
+      "Bank of China Tower, Hong Kong",
+      "Federation Tower, Russia",
+      "Empire State Building, United States"
     ],
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2026-12-30T06:49:10.081165+00:00"
+    "updated": "2026-12-31T06:49:28.078103+00:00"
   },
-  "generated_at": "2026-12-30T06:49:10.081165+00:00",
+  "generated_at": "2026-12-31T06:49:28.078103+00:00",
   "warnings": []
 }

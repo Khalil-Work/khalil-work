@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-30
+## Daily inspiration · 2026-12-31
 
-> Failure is feedback. Learn from it and move on.
+> If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
 
-— **Jack Butcher**
+— **Unknown**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-30
+## General-knowledge trivia · 2026-12-31
 
-Which is the capital of Spain?
+Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?
 
-- **A.** Barcelona
-- **B.** Lisboa
-- **C.** Madrid
-- **D.** Paris
+- **A.** Gevora Hotal, United Arab Emirates
+- **B.** Bank of China Tower, Hong Kong
+- **C.** Federation Tower, Russia
+- **D.** Empire State Building, United States
 
 <details><summary>Reveal the answer</summary>
 
-**Madrid**
+**Empire State Building, United States**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-30T06:49:10.081165+00:00.
+Timing sample last refreshed: 2026-12-31T06:49:28.078103+00:00.
 
-Last refresh attempt: 2026-12-30T06:49:10.081165+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2026-12-31T06:49:28.078103+00:00. If a provider is unavailable, its previous content and original date remain visible.
