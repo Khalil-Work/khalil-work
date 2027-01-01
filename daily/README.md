@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2026-12-31
+## Daily inspiration · 2027-01-01
 
-> If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
+> Most people achieved their greatest success one step beyond what looked like their greatest failure.
 
-— **Unknown**
+— **Brian Tracy**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2026-12-31
+## General-knowledge trivia · 2027-01-01
 
-Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?
+What character was once considered to be the 27th letter of the alphabet?
 
-- **A.** Gevora Hotal, United Arab Emirates
-- **B.** Bank of China Tower, Hong Kong
-- **C.** Federation Tower, Russia
-- **D.** Empire State Building, United States
+- **A.** Pilcrow
+- **B.** Tilde
+- **C.** Interrobang
+- **D.** Ampersand
 
 <details><summary>Reveal the answer</summary>
 
-**Empire State Building, United States**
+**Ampersand**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2026-12-31T06:49:28.078103+00:00.
+Timing sample last refreshed: 2027-01-01T07:14:23.604590+00:00.
 
-Last refresh attempt: 2026-12-31T06:49:28.078103+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2027-01-01T07:14:23.604590+00:00. If a provider is unavailable, its previous content and original date remain visible.
