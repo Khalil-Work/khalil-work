@@ -1,25 +1,25 @@
 # Daily inspiration & curiosity
 
-## Daily inspiration · 2027-01-01
+## Daily inspiration · 2027-01-02
 
-> Most people achieved their greatest success one step beyond what looked like their greatest failure.
+> The less people know, the more stubbornly they know it.
 
-— **Brian Tracy**
+— **Osho**
 
 Inspirational quotes provided by [ZenQuotes API](https://zenquotes.io/).
 
-## General-knowledge trivia · 2027-01-01
+## General-knowledge trivia · 2027-01-02
 
-What character was once considered to be the 27th letter of the alphabet?
+In which country was the Michelin tire company founded in 1889?
 
-- **A.** Pilcrow
-- **B.** Tilde
-- **C.** Interrobang
-- **D.** Ampersand
+- **A.** United Kingdom
+- **B.** France
+- **C.** Germany
+- **D.** Italy
 
 <details><summary>Reveal the answer</summary>
 
-**Ampersand**
+**France**
 
 </details>
 
@@ -36,6 +36,6 @@ Timezone **UTC+8**. Up to 300 recent public events, within 30 days. These are pu
 | Evening | 0 |
 | Night | 0 |
 
-Timing sample last refreshed: 2027-01-01T07:14:23.604590+00:00.
+Timing sample last refreshed: 2027-01-02T06:45:30.542446+00:00.
 
-Last refresh attempt: 2027-01-01T07:14:23.604590+00:00. If a provider is unavailable, its previous content and original date remain visible.
+Last refresh attempt: 2027-01-02T06:45:30.542446+00:00. If a provider is unavailable, its previous content and original date remain visible.

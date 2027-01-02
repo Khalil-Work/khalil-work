@@ -1,20 +1,20 @@
 {
   "quote": {
-    "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
-    "author": "Brian Tracy",
-    "date": "2027-01-01",
+    "text": "The less people know, the more stubbornly they know it.",
+    "author": "Osho",
+    "date": "2027-01-02",
     "source": "https://zenquotes.io/"
   },
   "trivia": {
-    "question": "What character was once considered to be the 27th letter of the alphabet?",
-    "answer": "Ampersand",
+    "question": "In which country was the Michelin tire company founded in 1889?",
+    "answer": "France",
     "options": [
-      "Pilcrow",
-      "Tilde",
-      "Interrobang",
-      "Ampersand"
+      "United Kingdom",
+      "France",
+      "Germany",
+      "Italy"
     ],
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "https://opentdb.com/",
     "license": "CC BY-SA 4.0"
   },
@@ -29,8 +29,8 @@
     "timezone": "UTC+8",
     "sample": "Up to 300 recent public events, within 30 days",
     "earliest_push": null,
-    "updated": "2027-01-01T07:14:23.604590+00:00"
+    "updated": "2027-01-02T06:45:30.542446+00:00"
   },
-  "generated_at": "2027-01-01T07:14:23.604590+00:00",
+  "generated_at": "2027-01-02T06:45:30.542446+00:00",
   "warnings": []
 }
